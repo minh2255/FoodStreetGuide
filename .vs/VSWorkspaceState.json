@@ -1,0 +1,17 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\MobileApp",
+    "\\src",
+    "\\src\\MobileApp",
+    "\\src\\MobileApp\\Core",
+    "\\src\\WebAPI",
+    "\\src\\WebAPI\\bin",
+    "\\src\\WebAPI\\bin\\ARM64",
+    "\\src\\WebAPI\\bin\\ARM64\\Debug",
+    "\\src\\WebAPI\\bin\\ARM64\\Debug\\net10.0",
+    "\\src\\WebAPI\\bin\\ARM64\\Debug\\net10.0\\runtimes"
+  ],
+  "SelectedNode": "\\src\\WebAPI\\WebAPI.csproj",
+  "PreviewInSolutionExplorer": false
+}
