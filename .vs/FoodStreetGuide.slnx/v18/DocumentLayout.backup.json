@@ -3,24 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\MobileApp.csproj||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\MobileApp\\MobileApp.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{5FA9C339-C13B-86DA-4479-DFE47BAE9035}|src\\WebAdmin\\WebAdmin.csproj|c:\\users\\hp\\downloads\\foodstreetguide\\src\\webadmin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FA9C339-C13B-86DA-4479-DFE47BAE9035}|src\\WebAdmin\\WebAdmin.csproj|solutionrelative:src\\webadmin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\MauiProgram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\MobileApp\\MauiProgram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5FA9C339-C13B-86DA-4479-DFE47BAE9035}|src\\WebAdmin\\WebAdmin.csproj|c:\\users\\hp\\downloads\\foodstreetguide\\src\\webadmin\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5FA9C339-C13B-86DA-4479-DFE47BAE9035}|src\\WebAdmin\\WebAdmin.csproj|solutionrelative:src\\webadmin\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\App.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\MobileApp\\App.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{5FA9C339-C13B-86DA-4479-DFE47BAE9035}|src\\WebAdmin\\WebAdmin.csproj|c:\\users\\hp\\downloads\\foodstreetguide\\src\\webadmin\\components\\pages\\pois.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5FA9C339-C13B-86DA-4479-DFE47BAE9035}|src\\WebAdmin\\WebAdmin.csproj|solutionrelative:src\\webadmin\\components\\pages\\pois.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\App.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\MobileApp\\App.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\MobileApp\\MobileApp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MobileApp\\MobileApp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+      "AbsoluteMoniker": "D:0:0:{5FA9C339-C13B-86DA-4479-DFE47BAE9035}|src\\WebAdmin\\WebAdmin.csproj|c:\\users\\hp\\downloads\\foodstreetguide\\src\\webadmin\\webadmin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5FA9C339-C13B-86DA-4479-DFE47BAE9035}|src\\WebAdmin\\WebAdmin.csproj|solutionrelative:src\\webadmin\\webadmin.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,73 +26,56 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MobileApp.csproj",
-              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\MobileApp\\MobileApp.csproj",
-              "RelativeDocumentMoniker": "MobileApp\\MobileApp.csproj",
-              "ToolTip": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\MobileApp\\MobileApp.csproj",
-              "RelativeToolTip": "MobileApp\\MobileApp.csproj",
-              "ViewState": "AgIAAD8AAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-20T11:34:41.204Z",
-              "IsPinned": true,
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\WebAdmin\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "src\\WebAdmin\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\WebAdmin\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "src\\WebAdmin\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAABMAAAAAAAAAAAAUwCQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T08:20:40.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Pois.razor",
+              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\WebAdmin\\Components\\Pages\\Pois.razor",
+              "RelativeDocumentMoniker": "src\\WebAdmin\\Components\\Pages\\Pois.razor",
+              "ToolTip": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\WebAdmin\\Components\\Pages\\Pois.razor",
+              "RelativeToolTip": "src\\WebAdmin\\Components\\Pages\\Pois.razor",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-27T08:13:06.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\WebAdmin\\Program.cs",
+              "RelativeDocumentMoniker": "src\\WebAdmin\\Program.cs",
+              "ToolTip": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\WebAdmin\\Program.cs",
+              "RelativeToolTip": "src\\WebAdmin\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T03:26:43.76Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\App.xaml.cs",
-              "RelativeDocumentMoniker": "src\\MobileApp\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\App.xaml.cs",
-              "RelativeToolTip": "src\\MobileApp\\App.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-20T11:40:40.939Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\App.xaml",
-              "RelativeDocumentMoniker": "src\\MobileApp\\App.xaml",
-              "ToolTip": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\App.xaml",
-              "RelativeToolTip": "src\\MobileApp\\App.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-20T11:40:39.305Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MobileApp.csproj",
-              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\MobileApp.csproj",
-              "RelativeDocumentMoniker": "src\\MobileApp\\MobileApp.csproj",
-              "ToolTip": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\MobileApp.csproj",
-              "RelativeToolTip": "src\\MobileApp\\MobileApp.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "WebAdmin.csproj",
+              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\WebAdmin\\WebAdmin.csproj",
+              "RelativeDocumentMoniker": "src\\WebAdmin\\WebAdmin.csproj",
+              "ToolTip": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\WebAdmin\\WebAdmin.csproj",
+              "RelativeToolTip": "src\\WebAdmin\\WebAdmin.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-20T11:36:30.437Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MauiProgram.cs",
-              "DocumentMoniker": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\MauiProgram.cs",
-              "RelativeDocumentMoniker": "src\\MobileApp\\MauiProgram.cs",
-              "ToolTip": "C:\\Users\\Hp\\Downloads\\FoodStreetGuide\\src\\MobileApp\\MauiProgram.cs",
-              "RelativeToolTip": "src\\MobileApp\\MauiProgram.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-20T11:04:10.184Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-27T03:26:39.41Z"
             }
           ]
         }

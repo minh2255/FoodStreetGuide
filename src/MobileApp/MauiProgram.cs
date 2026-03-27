@@ -1,5 +1,8 @@
+using Microsoft.Maui.Controls.Hosting;
+using Microsoft.Maui.Hosting;
 using MobileApp.Core.Interfaces;
 using MobileApp.Services;
+using MobileApp.Views;
 
 namespace MobileApp;
 
@@ -10,14 +13,13 @@ public static class MauiProgram
         var builder = MauiApp.CreateBuilder();
 
         builder
-            .UseMaui()
+            .UseMauiApp<App>()
             .ConfigureFonts(fonts =>
             {
                 fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                 fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
             });
 
-        // Dùng DeviceTtsService khi dev (không cần server)
         builder.Services.AddSingleton<ITtsService, DeviceTtsService>();
         builder.Services.AddSingleton<IAudioQueueService, AudioQueueService>();
         builder.Services.AddSingleton<IAudioCacheService, AudioCacheService>();

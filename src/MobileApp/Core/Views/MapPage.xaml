@@ -1,39 +1,65 @@
-<xmls version="1.0" encoding = "utf-8" ?>
-      <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-                   xmlns:x"http://schemas.microsoft.microsoft.com/winfx/2009/xaml"
-                   x:Class="MobileApp.Views.MapPage"
-                   Tittle="Khu phố ẩm thực">
-          
-          <VerticalStackLayout Padding="16" Spacing="12">
-              
-              <Label Text="Chọn điểm tham quan"
-                     Fontsize="20"
-                     FontAttributes="bold"
-                     HorizontalOptions="center"/>
-              
-              <Frame BorderColor ="Orange" CornerRadius="10" Padding="12">
-                  <VerticalStackLayout Spacing="8">
-                    <Label Text="Quán phở"
-                             Fontsize="16"/>
-                      <Button Text="Nghe thuyết minh"
-                              BackgroundColor="Orange"
-                              TextColor="White"
-                              CornerRadius="8"
-                              Clicked="OnpoiClicked"
-                              CommandParameter="poi_001"/>
-                  </VerticalStackLayout>
-              </Frame>
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MobileApp.Views.MapPage"
+             Title="Khu Phố Ẩm Thực">
 
-            <Frame BackgroundColor ="Orange" BorderColor="Black" CornerRadius="8">
-                    <Label x:Name="Statuslabel"
-                           Text="Chọn 1 điểm nghe"
-                           HorizontalOptions="center"
-                           Fontsize="14"
-                           TextColor="DarkOrange"/>
-            </Frame>
-        </VerticalStackLayout>
-      </ContentPage>
-          
+	<VerticalStackLayout Padding="16" Spacing="12">
+
+		<Label Text="Chọn điểm tham quan"
+               FontSize="20"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"/>
+
+		<Frame BorderColor="Orange" CornerRadius="10" Padding="12">
+			<VerticalStackLayout Spacing="8">
+				<Label Text="🍜 Quán Phở Bà Dậu" FontSize="16"/>
+				<Label Text="Phở bò truyền thống từ 1970" FontSize="13" TextColor="Gray"/>
+				<Button Text="▶ Nghe thuyết minh"
+                        BackgroundColor="Orange"
+                        TextColor="White"
+                        CornerRadius="8"
+                        Clicked="OnPoiClicked"
+                        CommandParameter="poi_001"/>
+			</VerticalStackLayout>
+		</Frame>
+
+		<Frame BorderColor="Orange" CornerRadius="10" Padding="12">
+			<VerticalStackLayout Spacing="8">
+				<Label Text="🥗 Bánh Mì Hùng" FontSize="16"/>
+				<Label Text="Bánh mì đặc sản nổi tiếng nhất phố" FontSize="13" TextColor="Gray"/>
+				<Button Text="▶ Nghe thuyết minh"
+                        BackgroundColor="Orange"
+                        TextColor="White"
+                        CornerRadius="8"
+                        Clicked="OnPoiClicked"
+                        CommandParameter="poi_002"/>
+			</VerticalStackLayout>
+		</Frame>
+
+		<Frame BorderColor="Orange" CornerRadius="10" Padding="12">
+			<VerticalStackLayout Spacing="8">
+				<Label Text="🍹 Chè Bà Ba" FontSize="16"/>
+				<Label Text="Chè truyền thống Nam Bộ" FontSize="13" TextColor="Gray"/>
+				<Button Text="▶ Nghe thuyết minh"
+                        BackgroundColor="Orange"
+                        TextColor="White"
+                        CornerRadius="8"
+                        Clicked="OnPoiClicked"
+                        CommandParameter="poi_003"/>
+			</VerticalStackLayout>
+		</Frame>
+
+		<Frame BackgroundColor="#FFF3E0" BorderColor="Orange" CornerRadius="8">
+			<Label x:Name="StatusLabel"
+                   Text="Chọn một điểm để nghe thuyết minh"
+                   HorizontalOptions="Center"
+                   FontSize="14"
+                   TextColor="DarkOrange"/>
+		</Frame>
+
+	</VerticalStackLayout>
+</ContentPage>
               
               
                 

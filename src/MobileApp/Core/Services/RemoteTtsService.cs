@@ -1,3 +1,4 @@
+using System.Net.Http.Json;
 using MobileApp.Core.Interfaces;
 
 namespace MobileApp.Services;
@@ -12,11 +13,11 @@ public class RemoteTtsService : ITtsService
         _http = new HttpClient();
     }
 
-    public async Task<string?> GetAudioUrlAsync(string poiID, string text, string language = "vi")
+    public async Task<string?> GetAudioUrlAsync(string poiId, string text, string language = "vi")
     {
         try
         {
-            var request = new { poiID, text, language };
+            var request = new { poiId, text, language };
             var response = await _http.PostAsJsonAsync(
                 $"{_baseUrl}/api/Tts/generate", request);
 
@@ -35,4 +36,4 @@ public class RemoteTtsService : ITtsService
     }
 }
 
-public record TtsResponse(string AudioUrl, string PoiID);
+public record TtsResponse(string AudioUrl, string PoiId);

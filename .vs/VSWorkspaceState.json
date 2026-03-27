@@ -1,17 +1,16 @@
 {
   "ExpandedNodes": [
     "",
-    "\\MobileApp",
     "\\src",
     "\\src\\MobileApp",
-    "\\src\\MobileApp\\Core",
-    "\\src\\WebAPI",
-    "\\src\\WebAPI\\bin",
-    "\\src\\WebAPI\\bin\\ARM64",
-    "\\src\\WebAPI\\bin\\ARM64\\Debug",
-    "\\src\\WebAPI\\bin\\ARM64\\Debug\\net10.0",
-    "\\src\\WebAPI\\bin\\ARM64\\Debug\\net10.0\\runtimes"
+    "\\src\\MobileApp\\Core\\Platforms",
+    "\\src\\WebAdmin",
+    "\\src\\WebAdmin\\Components",
+    "\\src\\WebAdmin\\Components\\Layout",
+    "\\src\\WebAdmin\\Components\\Pages",
+    "\\src\\WebAdmin\\Properties",
+    "\\src\\WebAdmin\\wwwroot"
   ],
-  "SelectedNode": "\\src\\WebAPI\\WebAPI.csproj",
+  "SelectedNode": "\\FoodStreetGuide.slnx",
   "PreviewInSolutionExplorer": false
 }

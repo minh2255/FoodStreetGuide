@@ -9,16 +9,16 @@ public class AudioQueueService : IAudioQueueService
     private DateTime _lastPlayedAt = DateTime.MinValue;
     private readonly TimeSpan _cooldown = TimeSpan.FromSeconds(3);
 
-    public async Task PlayAsync(string poiID, Func<Task> playAction)
+    public async Task PlayAsync(string poiId, Func<Task> playAction)
     {
         await _lock.WaitAsync();
         try
         {
-            if (_lastPoiID == poiID &&
+            if (_lastPoiId == poiId &&
                 DateTime.Now - _lastPlayedAt < _cooldown)
                 return;
 
-            _lastPoiID = poiID;
+            _lastPoiId = poiId;
             _lastPlayedAt = DateTime.Now;
         }
         finally

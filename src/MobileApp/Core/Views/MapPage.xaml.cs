@@ -7,7 +7,6 @@ public partial class MapPage : ContentPage
     private readonly ITtsService _tts;
     private readonly IAudioQueueService _queue;
 
-    // Dữ liệu POI tạm thời
     private readonly Dictionary<string, string> _poiTexts = new()
     {
         { "poi_001", "Chào mừng bạn đến với Quán Phở Bà Dậu. Quán được thành lập từ năm 1970 với công thức phở bò truyền thống." },

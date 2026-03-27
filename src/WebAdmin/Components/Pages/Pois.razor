@@ -1,0 +1,58 @@
+@page "/pois"
+@rendermode InteractiveServer
+@inject IHttpClientFactory HttpFactory
+
+<h3>Quản lý điểm tham quan (POI)</h3>
+
+@if (pois == null)
+{
+    <p>Đang tải...</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Tên</th>
+                <th>Mô tả</th>
+                <th>Vĩ độ</th>
+                <th>Kinh độ</th>
+                <th>Bán kính (m)</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var poi in pois)
+            {
+                <tr>
+                    <td>@poi.Id</td>
+                    <td>@poi.Name</td>
+                    <td>@poi.Description</td>
+                    <td>@poi.Latitude</td>
+                    <td>@poi.Longitude</td>
+                    <td>@poi.RadiusMeters</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<PoiDto>? pois;
+
+    protected override async Task OnInitializedAsync()
+    {
+        var http = HttpFactory.CreateClient("WebAPI");
+        pois = await http.GetFromJsonAsync<List<PoiDto>>("/api/Poi");
+    }
+
+    public class PoiDto
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = "";
+        public string Description { get; set; } = "";
+        public double Latitude { get; set; }
+        public double Longitude { get; set; }
+        public double RadiusMeters { get; set; }
+    }
+}

@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="MobileApp/MobileApp.csproj" />
+  <Folder Name="/src/">
+    <Project Path="src/WebAdmin/WebAdmin.csproj" />
+  </Folder>
+  <Project Path="src/MobileApp/MobileApp.csproj" />
 </Solution>
